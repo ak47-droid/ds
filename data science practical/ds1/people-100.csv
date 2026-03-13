@@ -1,0 +1,32 @@
+what if analysis,,,,,
+Scenario Summary,,,,,
+,,Current Values:,plan1,plan2,plan3
+,,,Created by Sobiya Sayed on 05/03/2026,Created by Sobiya Sayed on 05/03/2026,Created by Sobiya Sayed on 05/03/2026
+Changing Cells:,,,,,
+,$C$37,2000,500,1000,1200
+,$C$38,2000,1500,1000,1200
+Result Cells:,,,,,
+,$C$39,36000,38000,38000,37600
+Notes:  Current Values column represents values of changing cells at,,,,,
+time Scenario Summary Report was created.  Changing cells for each,,,,,
+scenario are highlighted in gray.,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+goal seek,,,,,
+"The selling price of product is 22000,when cost price is 9000, advt expenses 900 obtain the solution for:",,,,,
+"1) The cost price so that the profit will be 20,000.",,,,,
+,,,,,
+cost price,advt,selling price,profit,,
+1100,900,22000,20000,,
+,,,,,
+2)The selling price so that profit will be 21000.,,,,,
+,,,,,
+cost price ,advt,selling price,profit,,
+9000,900,30900,21000,,
